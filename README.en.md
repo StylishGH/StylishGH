@@ -2,7 +2,7 @@
 
 # Guilherme Henrique Mendes
 
-**Junior Data Analyst · Analytics Engineer · BI**
+**Junior Data Scientist · Analytics Engineer · BI**
 
 *Quantitative rigor (UFF Mathematics + 6x military admissions) · Production data engineering · Stakeholder communication*
 
@@ -61,7 +61,7 @@ Furthermore, my experience as a **private mathematics and physics tutor** forged
       <h3 align="center">📐 LemmaS — Adaptive EdTech & Math Intelligence Platform</h3>
       <p align="center"><em>Production platform integrating vector search, SM-2 spaced repetition, and multi-provider Socratic AI tutoring</em></p>
       <ul>
-        <li><strong>Real-world Scale:</strong> <strong>21,272 questions</strong> cataloged from official military boards and <strong>2,000 axiomatic lemmas</strong> mapped in Supabase PostgreSQL.</li>
+        <li><strong>Real-world Scale:</strong> <strong>21,578 questions</strong> cataloged from official military boards and <strong>3,000 axiomatic lemmas</strong> mapped in Supabase PostgreSQL.</li>
         <li><strong>Automated ETL Pipeline:</strong> PDF ingestion via <code>PyMuPDF</code>, native XObject figure extraction, and strict taxonomic classification by exam board and difficulty.</li>
         <li><strong>Socratic AI Engine:</strong> Multi-provider architecture (Gemini 2.5 Flash + NVIDIA NIM) with resilient fallbacks, latency caching, and LaTeX sanitization.</li>
         <li><strong>Vector Search & SM-2:</strong> Semantic embeddings via <code>pgvector</code> (HNSW indexing) for sub-100ms retrieval and SM-2 algorithm for long-term knowledge retention.</li>
@@ -103,17 +103,17 @@ Furthermore, my experience as a **private mathematics and physics tutor** forged
 
 ## 🎯 Education & Distinctions
 
-- 🎓 **B.Sc. in Mathematics (Teaching Track)** — Universidade Federal Fluminense (UFF / CEDERJ) *(Expected graduation: 2027)*
+- 🎓 **B.Sc. in Mathematics (Teaching Track)** — Universidade Federal Fluminense (UFF / CEDERJ) *(Expected graduation: 2028)*
 - ⚓ **EFOMM** — Admitted 2x *(Calculus, Physics, Linear Algebra, and English)*
 - ✈️ **EEAr** — Admitted 3x
 - 🎖️ **ESA** — Admitted 1x
-- 🌐 **Languages:** Portuguese (Native) · English (Fluent technical reading, intermediate written/spoken communication)
+- 🌐 **Languages:** Portuguese (Native) · English (EF SET C1)
 
 ---
 
 ## 📬 Contact & Open Opportunities
 
-Actively seeking entry-level full-time opportunities as a **Junior Data Analyst**, **Analytics Engineer**, or **BI Analyst**.
+Actively seeking entry-level full-time opportunities as a **Junior Data Scientist**, **Analytics Engineer**, or **BI Analyst**.
 
 - 💼 **LinkedIn:** [linkedin.com/in/ghmendes02](https://www.linkedin.com/in/ghmendes02/)
 - 📧 **Professional Email:** [guiguimendes2002@gmail.com](mailto:guiguimendes2002@gmail.com)
