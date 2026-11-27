@@ -2,7 +2,7 @@
 
 # Guilherme Henrique Mendes
 
-**Analista de Dados Júnior · Analytics Engineer · BI**
+**Cientista de Dados Júnior · Analytics Engineer · BI**
 
 *Rigor quantitativo (UFF Matemática + 6x aprovações militares) · Engenharia de dados em produção · Comunicação com stakeholders*
 
@@ -61,7 +61,7 @@ Além disso, atuo como **tutor particular de exatas**, onde desenvolvi a habilid
       <h3 align="center">📐 LemmaS — Plataforma EdTech de Aprendizado Adaptativo</h3>
       <p align="center"><em>Plataforma em produção que integra banco de dados vetorial, repetição espaçada SM-2 e tutoria socrática multi-provedor</em></p>
       <ul>
-        <li><strong>Escala Real:</strong> <strong>21.272 questões</strong> catalogadas de bancas militares e <strong>2.000 lemas axiomáticos</strong> mapeados em PostgreSQL (Supabase).</li>
+        <li><strong>Escala Real:</strong> <strong>21.578 questões</strong> catalogadas de bancas militares e <strong>3.000 lemas axiomáticos</strong> mapeados em PostgreSQL (Supabase).</li>
         <li><strong>Pipeline ETL:</strong> Ingestão automatizada de PDFs oficiais via <code>PyMuPDF</code>, extração nativa de figuras XObjects e taxonomia por banca e dificuldade.</li>
         <li><strong>Motor de Tutoria Socrática:</strong> Arquitetura multi-provedor (Gemini 2.5 Flash + NVIDIA NIM) com fallback resiliente, cache de inferência e validação estrita de LaTeX.</li>
         <li><strong>Busca Vetorial & SM-2:</strong> Embeddings com <code>pgvector</code> (índices HNSW) para busca semântica sub-100ms e algoritmo SM-2 para retenção de longo prazo.</li>
@@ -103,17 +103,17 @@ Além disso, atuo como **tutor particular de exatas**, onde desenvolvi a habilid
 
 ## 🎯 Formação & Conquistas
 
-- 🎓 **Licenciatura em Matemática** — Universidade Federal Fluminense (UFF / CEDERJ) *(Previsão de conclusão: 2027)*
+- 🎓 **Licenciatura em Matemática** — Universidade Federal Fluminense (UFF / CEDERJ) *(Previsão de conclusão: 2028)*
 - ⚓ **EFOMM** — Aprovado 2x *(Cálculo Diferencial e Integral, Física, Álgebra Linear e Inglês)*
 - ✈️ **EEAr** — Aprovado 3x
 - 🎖️ **ESA** — Aprovado 1x
-- 🌐 **Idiomas:** Português (Nativo) · Inglês (Leitura técnica fluente, escrita e comunicação intermediária)
+- 🌐 **Idiomas:** Português (Nativo) · Inglês (EF SET C1)
 
 ---
 
 ## 📬 Contato & Conexão
 
-Estou ativamente buscando oportunidades efetivas (CLT/PJ) como **Analista de Dados Júnior**, **Analytics Engineer** ou **Analista de BI**.
+Estou ativamente buscando oportunidades efetivas (CLT/PJ) como **Cientista de Dados Júnior**, **Analytics Engineer** ou **Analista de BI**.
 
 - 💼 **LinkedIn:** [linkedin.com/in/ghmendes02](https://www.linkedin.com/in/ghmendes02/)
 - 📧 **E-mail Profissional:** [guiguimendes2002@gmail.com](mailto:guiguimendes2002@gmail.com)
